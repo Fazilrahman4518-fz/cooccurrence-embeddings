@@ -1,0 +1,1 @@
+PYTHONPATH=. python -m embeddings.cli --corpus data/corpus.txt --word cats --window 2 --top-n 4
